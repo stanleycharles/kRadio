@@ -1,0 +1,36 @@
+import Header from '@/components/Header';
+import Logo from '@/components/Logo';
+import Schedule from '@/components/Schedule';
+import AudioPlayer from '@/components/AudioPlayer';
+
+export default function Home() {
+  return (
+    <div className="min-h-screen flex flex-col">
+      <Header />
+      <main className="flex-1 container mx-auto px-4 md:px-8 py-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          {/* Left Sidebar - Schedule */}
+          <aside className="lg:col-span-3">
+            <Schedule />
+          </aside>
+
+          {/* Center - Logo */}
+          <div className="lg:col-span-9 flex flex-col items-center justify-start">
+            <Logo />
+            <p className="text-red-600 font-normal text-lg md:text-xl mt-8">
+              On Air
+            </p>
+          </div>
+        </div>
+      </main>
+
+      {/* Footer - Audio Player */}
+      <AudioPlayer />
+
+      {/* Copyright */}
+      <footer className="text-right px-4 md:px-8 py-4 text-xs text-gray-600">
+        © KRKDL copyright 2017
+      </footer>
+    </div>
+  );
+}
