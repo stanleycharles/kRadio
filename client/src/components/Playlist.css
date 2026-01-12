@@ -1,0 +1,13 @@
+.playlist {
+  padding: 1rem;
+}
+
+.playlist ul {
+  list-style: none;
+  padding: 0;
+}
+
+.playlist a {
+  color: #000;
+  text-decoration: none;
+}
